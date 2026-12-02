@@ -17,6 +17,14 @@
 
 <br>
 
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmharRegidor/OmharRegidor/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmharRegidor/OmharRegidor/output/snake-light.svg">
+  <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/OmharRegidor/OmharRegidor/output/snake-dark.svg" width="100%">
+</picture>
+
 **Also built for clients** (names kept private): a WhatsApp ordering system with an order dashboard, a booking page that never turns a customer away, a creator finder, a documentary video generator, and a tutor check-in tool.
 
 <br>
