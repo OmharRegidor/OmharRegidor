@@ -46,7 +46,7 @@
 
 <a href="https://wa.me/639506009518?text=Hi%20Omhar%2C%20I%20saw%20your%20GitHub%20and%20want%20to%20talk%20about%20a%20project."><picture>
   <source media="(max-width: 600px)" srcset="./assets/btn-hire-m.svg">
-  <img src="./assets/btn-hire.svg" width="100%" alt="Hire me on WhatsApp. Philippines, UTC+8.">
+  <img src="./assets/btn-hire.svg" width="100%" alt="Hire me on WhatsApp">
 </picture></a>
 
 <br>
