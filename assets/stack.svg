@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
+  <style>
+    .sans{font-family:Inter,"Segoe UI",Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  </style>
+  <rect width="1200" height="340" rx="24" fill="#0b0b0d"/>
+  <rect x=".5" y=".5" width="1199" height="339" rx="23.5" stroke="#fff" stroke-opacity=".08"/>
+  <text x="56" y="70" class="mono" font-size="14" letter-spacing="3" fill="#8b8b93">05 · TOOLS I REACH FOR</text>
+
+  <!-- backend, highlighted -->
+  <rect x="56" y="100" width="520" height="200" rx="18" fill="#08231a" stroke="#00FF88" stroke-opacity=".5"/>
+  <text x="84" y="142" class="sans" font-size="22" font-weight="700" fill="#00FF88">Backend · my main craft</text>
+  <g class="mono" font-size="16" fill="#d3fbe7">
+    <text x="84" y="184">Node.js   Express   Python</text>
+    <text x="84" y="214">PostgreSQL   Supabase   MySQL</text>
+    <text x="84" y="244">Redis   REST APIs   Webhooks</text>
+    <text x="84" y="274">Auth   Row-level security   Cron</text>
+  </g>
+
+  <g>
+    <rect x="600" y="100" width="260" height="92" rx="18" fill="#17171b" stroke="#2a2a31"/>
+    <text x="624" y="136" class="sans" font-size="18" font-weight="700" fill="#f4f4f5">AI</text>
+    <text x="624" y="166" class="mono" font-size="14" fill="#a1a1aa">Claude · Gemini · Groq · n8n</text>
+
+    <rect x="884" y="100" width="260" height="92" rx="18" fill="#17171b" stroke="#2a2a31"/>
+    <text x="908" y="136" class="sans" font-size="18" font-weight="700" fill="#f4f4f5">Front end</text>
+    <text x="908" y="166" class="mono" font-size="14" fill="#a1a1aa">Next.js · React · Tailwind</text>
+
+    <rect x="600" y="208" width="260" height="92" rx="18" fill="#17171b" stroke="#2a2a31"/>
+    <text x="624" y="244" class="sans" font-size="18" font-weight="700" fill="#f4f4f5">Mobile</text>
+    <text x="624" y="274" class="mono" font-size="14" fill="#a1a1aa">Expo · React Native</text>
+
+    <rect x="884" y="208" width="260" height="92" rx="18" fill="#17171b" stroke="#2a2a31"/>
+    <text x="908" y="244" class="sans" font-size="18" font-weight="700" fill="#f4f4f5">Shipping</text>
+    <text x="908" y="274" class="mono" font-size="14" fill="#a1a1aa">Vercel · Docker · GitHub Actions</text>
+  </g>
+</svg>
