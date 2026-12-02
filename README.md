@@ -15,10 +15,6 @@
 
 <img src="./assets/stack.svg" width="100%" alt="Backend is my main craft. Node.js, Express, Python, PostgreSQL, Supabase, MySQL, Redis, REST APIs, webhooks, auth and cron. Also AI, front end, mobile and shipping tools.">
 
-<br>
-
-<br>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmharRegidor/OmharRegidor/output/snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmharRegidor/OmharRegidor/output/snake-light.svg">

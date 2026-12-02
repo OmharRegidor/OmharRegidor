@@ -22,6 +22,9 @@ jobs:
             dist/snake-dark.svg?palette=github-dark&color_snake=#00FF88&color_dots=#161b22,#0b3d24,#06703a,#00b860,#00FF88
             dist/snake-light.svg?palette=github-light&color_snake=#009E55&color_dots=#ebedf0,#b7f0d0,#5fd896,#1fb866,#009E55
 
+      - name: Trim empty space above the grid
+        run: sed -i 's/viewBox="-16 -32 880 192" width="880" height="192"/viewBox="-16 -20 880 180" width="880" height="180"/' dist/*.svg
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
