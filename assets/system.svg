@@ -10,7 +10,7 @@
   </defs>
   <rect width="1200" height="600" rx="24" fill="#0b0b0d"/>
   <rect width="1200" height="600" rx="24" fill="url(#g)"/>
-  <rect x=".5" y=".5" width="1199" height="599" rx="23.5" stroke="#fff" stroke-opacity=".08"/>
+  <rect x=".5" y=".5" width="1199" height="599" rx="23.5" stroke="#2a2a31"/>
 
   <text x="56" y="70" class="mono" font-size="14" letter-spacing="3" fill="#8b8b93">01 · HOW I BUILD</text>
   <text x="56" y="114" class="sans" font-size="36" font-weight="700" letter-spacing="-1" fill="#f4f4f5">Every request takes the safe path.</text>
@@ -73,7 +73,7 @@
   <text x="962" y="462" class="mono" font-size="13" fill="#00FF88">backup if one fails</text>
 
   <!-- footer rules -->
-  <line x1="56" y1="520" x2="1144" y2="520" stroke="#fff" stroke-opacity=".08"/>
+  <line x1="56" y1="520" x2="1144" y2="520" stroke="#2a2a31"/>
   <g class="mono" font-size="14" fill="#8b8b93">
     <text x="56" y="560">→ users only see their own data</text>
     <text x="440" y="560">→ every change leaves a record</text>

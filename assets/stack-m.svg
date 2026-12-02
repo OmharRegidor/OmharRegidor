@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" fill="none">
+  <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}} .blink{animation:b 1.6s ease-in-out infinite} @keyframes b{0%,100%{opacity:1}50%{opacity:.3}}</style>
+  <rect width="600" height="900" rx="28" fill="#0b0b0d"/>
+  <rect x=".5" y=".5" width="599" height="899" rx="27.5" stroke="#2a2a31"/>
+  <text x="40" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#8b8b93" letter-spacing="3">TOOLS I REACH FOR</text>
+  <rect x="40" y="104" width="520" height="300" rx="20" fill="#0a2417" stroke="#00FF88"/>
+  <text x="72" y="160" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="32" fill="#00FF88" font-weight="700">Backend · main craft</text>
+  <text x="72" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#d3fbe7">Node.js · Express</text>
+  <text x="72" y="254" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#d3fbe7">Python · PostgreSQL</text>
+  <text x="72" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#d3fbe7">Supabase · MySQL · Redis</text>
+  <text x="72" y="338" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#d3fbe7">APIs · Webhooks · Auth</text>
+  <text x="72" y="380" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#d3fbe7">Cron · Row-level security</text>
+  <rect x="40" y="428" width="520" height="96" rx="20" fill="#17171b" stroke="#2a2a31"/>
+  <text x="72" y="470" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="28" fill="#f4f4f5" font-weight="700">AI</text>
+  <text x="72" y="504" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#a1a1aa">Claude · Gemini · n8n</text>
+  <rect x="40" y="540" width="520" height="96" rx="20" fill="#17171b" stroke="#2a2a31"/>
+  <text x="72" y="582" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="28" fill="#f4f4f5" font-weight="700">Front end</text>
+  <text x="72" y="616" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#a1a1aa">Next.js · React</text>
+  <rect x="40" y="652" width="520" height="96" rx="20" fill="#17171b" stroke="#2a2a31"/>
+  <text x="72" y="694" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="28" fill="#f4f4f5" font-weight="700">Mobile</text>
+  <text x="72" y="728" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#a1a1aa">Expo · React Native</text>
+  <rect x="40" y="764" width="520" height="96" rx="20" fill="#17171b" stroke="#2a2a31"/>
+  <text x="72" y="806" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="28" fill="#f4f4f5" font-weight="700">Shipping</text>
+  <text x="72" y="840" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#a1a1aa">Vercel · Docker · CI</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="804" viewBox="0 0 600 804" fill="none">
+  <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}} .blink{animation:b 1.6s ease-in-out infinite} @keyframes b{0%,100%{opacity:1}50%{opacity:.3}}</style>
+  <rect width="600" height="804" rx="28" fill="#0b0b0d"/>
+  <rect x=".5" y=".5" width="599" height="803" rx="27.5" stroke="#2a2a31"/>
+  <text x="40" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#8b8b93" letter-spacing="3">MY OWN PRODUCT · LIVE</text>
+  <text x="40" y="140" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="60" fill="#f4f4f5" font-weight="700" letter-spacing="-2">NoxaLoyalty</text>
+  <text x="40" y="196" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="28" fill="#a1a1aa">A rewards app for small shops.</text>
+  <text x="40" y="236" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="28" fill="#a1a1aa">Staff scan a QR. Points appear</text>
+  <text x="40" y="276" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="28" fill="#a1a1aa">on the customer's phone, live.</text>
+  <rect x="150" y="316" width="300" height="340" rx="40" fill="#17171b" stroke="#3a3a42"/>
+  <text x="300" y="376" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" fill="#8b8b93" text-anchor="middle">Your points</text>
+  <text x="300" y="456" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="72" fill="#00FF88" font-weight="700" text-anchor="middle">1,290</text>
+  <rect x="200" y="492" width="200" height="48" rx="24" fill="#0a2417" stroke="#00FF88"/>
+  <text x="300" y="524" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#00FF88" text-anchor="middle">+50 just now</text>
+  <rect x="200" y="576" width="200" height="14" rx="7" fill="#26262c"/><rect x="200" y="576" width="136" height="14" rx="7" fill="#00FF88"/>
+  <text x="300" y="628" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#8b8b93" text-anchor="middle">2 visits to a free coffee</text>
+  <text x="40" y="716" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#8b8b93">Next.js · Expo · Supabase · Realtime</text>
+  <text x="40" y="764" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#00FF88">noxaloyalty.com ↗</text>
+</svg>

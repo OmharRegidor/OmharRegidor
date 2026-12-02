@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600" fill="none">
+  <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}} .blink{animation:b 1.6s ease-in-out infinite} @keyframes b{0%,100%{opacity:1}50%{opacity:.3}}</style>
+  <rect width="300" height="600" rx="28" fill="#0b0b0d"/>
+  <rect x=".5" y=".5" width="299" height="599" rx="27.5" stroke="#2a2a31"/>
+  <text x="30" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#8b8b93" letter-spacing="2">RUNS 24/7</text>
+  <text x="30" y="140" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="50" fill="#f4f4f5" font-weight="700" letter-spacing="-1">Job bot</text>
+  <text x="30" y="230" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="28" fill="#a1a1aa">checks every</text>
+  <text x="30" y="290" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="56" fill="#f4f4f5" font-weight="700">5 min</text>
+  <text x="30" y="370" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="28" fill="#a1a1aa">costs</text>
+  <text x="30" y="436" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="56" fill="#00FF88" font-weight="700">$0/mo</text>
+  <text x="30" y="530" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#a1a1aa">writes my</text>
+  <text x="30" y="566" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#a1a1aa">applications</text>
+</svg>

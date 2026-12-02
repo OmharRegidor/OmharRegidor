@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="520" viewBox="0 0 600 520" fill="none">
+  <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}} .blink{animation:b 1.6s ease-in-out infinite} @keyframes b{0%,100%{opacity:1}50%{opacity:.3}}</style>
+  <rect width="600" height="520" rx="28" fill="#0b0b0d"/>
+  <rect x=".5" y=".5" width="599" height="519" rx="27.5" stroke="#2a2a31"/>
+  <text x="40" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#8b8b93" letter-spacing="3">BACKEND &amp; AI ENGINEER</text>
+  <text x="38" y="160" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="84" fill="#f4f4f5" font-weight="700" letter-spacing="-3">Omhar</text>
+  <text x="38" y="246" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="84" fill="#f4f4f5" font-weight="700" letter-spacing="-3">Regidor<tspan fill="#00FF88">.</tspan></text>
+  <text x="40" y="316" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="34" fill="#d4d4d8" font-weight="500">Everything after the click<tspan fill="#00FF88">.</tspan></text>
+  <rect x="40" y="360" width="330" height="64" rx="32" fill="#0a2417" stroke="#00FF88"/>
+  <circle cx="74" cy="392" r="8" fill="#00FF88" class="blink"/>
+  <text x="96" y="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#00FF88">Open for projects</text>
+  <text x="40" y="476" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#8b8b93">APIs · databases · AI agents</text>
+</svg>

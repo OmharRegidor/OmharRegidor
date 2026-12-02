@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1088" viewBox="0 0 600 1088" fill="none">
+  <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}} .blink{animation:b 1.6s ease-in-out infinite} @keyframes b{0%,100%{opacity:1}50%{opacity:.3}}</style>
+  <rect width="600" height="1088" rx="28" fill="#0b0b0d"/>
+  <rect x=".5" y=".5" width="599" height="1087" rx="27.5" stroke="#2a2a31"/>
+  <text x="40" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#8b8b93" letter-spacing="3">WHAT I BUILD FOR YOU</text>
+  <text x="40" y="130" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="46" fill="#f4f4f5" font-weight="700" letter-spacing="-1">Systems that run</text>
+  <text x="40" y="184" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="46" fill="#f4f4f5" font-weight="700" letter-spacing="-1">your business<tspan fill="#00FF88">.</tspan></text>
+  <rect x="40" y="224" width="520" height="176" rx="20" fill="#17171b" stroke="#2a2a31"/>
+  <text x="68" y="280" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="32" fill="#f4f4f5" font-weight="700">💬  WhatsApp &amp; ordering</text>
+  <text x="68" y="328" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="25" fill="#a1a1aa">Customers order in a chat.</text>
+  <text x="68" y="366" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="25" fill="#a1a1aa">Orders land in one dashboard.</text>
+  <rect x="40" y="420" width="520" height="176" rx="20" fill="#17171b" stroke="#2a2a31"/>
+  <text x="68" y="476" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="32" fill="#f4f4f5" font-weight="700">📅  Booking &amp; back office</text>
+  <text x="68" y="524" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="25" fill="#a1a1aa">Bookings, stock, staff, payments.</text>
+  <text x="68" y="562" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="25" fill="#a1a1aa">All in one database.</text>
+  <rect x="40" y="616" width="520" height="176" rx="20" fill="#17171b" stroke="#2a2a31"/>
+  <text x="68" y="672" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="32" fill="#f4f4f5" font-weight="700">🤖  AI agents &amp; chatbots</text>
+  <text x="68" y="720" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="25" fill="#a1a1aa">Answer customers day and night.</text>
+  <text x="68" y="758" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="25" fill="#a1a1aa">With a backup if one AI fails.</text>
+  <rect x="40" y="812" width="520" height="176" rx="20" fill="#17171b" stroke="#2a2a31"/>
+  <text x="68" y="868" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="32" fill="#f4f4f5" font-weight="700">⚙️  Automations</text>
+  <text x="68" y="916" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="25" fill="#a1a1aa">Reports, follow-ups, cleanup.</text>
+  <text x="68" y="954" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="25" fill="#a1a1aa">They run on their own.</text>
+  <text x="40" y="1052" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#00FF88">Start a project ↗</text>
+</svg>

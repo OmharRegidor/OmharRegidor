@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="600" viewBox="0 0 300 600" fill="none">
+  <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}} .blink{animation:b 1.6s ease-in-out infinite} @keyframes b{0%,100%{opacity:1}50%{opacity:.3}}</style>
+  <rect width="300" height="600" rx="28" fill="#0b0b0d"/>
+  <rect x=".5" y=".5" width="299" height="599" rx="27.5" stroke="#2a2a31"/>
+  <text x="30" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#8b8b93" letter-spacing="2">AI AGENTS</text>
+  <text x="30" y="140" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="50" fill="#f4f4f5" font-weight="700" letter-spacing="-1">9-agent</text>
+  <text x="30" y="196" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="50" fill="#f4f4f5" font-weight="700" letter-spacing="-1">dev team</text>
+  <rect x="30" y="230" width="72" height="72" rx="18" fill="#00FF88" fill-opacity="0.9"/><rect x="114" y="230" width="72" height="72" rx="18" fill="#00FF88" fill-opacity="0.45"/><rect x="198" y="230" width="72" height="72" rx="18" fill="#00FF88" fill-opacity="0.9"/><rect x="30" y="314" width="72" height="72" rx="18" fill="#00FF88" fill-opacity="0.45"/><rect x="114" y="314" width="72" height="72" rx="18" fill="#00FF88" fill-opacity="0.9"/><rect x="198" y="314" width="72" height="72" rx="18" fill="#00FF88" fill-opacity="0.45"/><rect x="30" y="398" width="72" height="72" rx="18" fill="#00FF88" fill-opacity="0.9"/><rect x="114" y="398" width="72" height="72" rx="18" fill="#00FF88" fill-opacity="0.45"/><rect x="198" y="398" width="72" height="72" rx="18" fill="#00FF88" fill-opacity="0.9"/>
+  <text x="30" y="530" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#a1a1aa">find → fix →</text>
+  <text x="30" y="566" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#a1a1aa">check again</text>
+</svg>

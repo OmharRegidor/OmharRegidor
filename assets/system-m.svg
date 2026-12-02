@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1060" viewBox="0 0 600 1060" fill="none">
+  <style>@media (prefers-reduced-motion:reduce){*{animation:none!important}} .blink{animation:b 1.6s ease-in-out infinite} @keyframes b{0%,100%{opacity:1}50%{opacity:.3}}</style>
+  <rect width="600" height="1060" rx="28" fill="#0b0b0d"/>
+  <rect x=".5" y=".5" width="599" height="1059" rx="27.5" stroke="#2a2a31"/>
+  <text x="40" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#8b8b93" letter-spacing="3">HOW I BUILD</text>
+  <text x="40" y="130" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="44" fill="#f4f4f5" font-weight="700" letter-spacing="-1">Every request takes</text>
+  <text x="40" y="182" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="44" fill="#f4f4f5" font-weight="700" letter-spacing="-1">the safe path.</text>
+  <path d="M300 300 V860" stroke="#3a3a42" stroke-width="3"/>
+  <rect x="40" y="222" width="520" height="90" rx="20" fill="#17171b" stroke="#2a2a31"/>
+  <text x="300" y="278" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="28" fill="#e4e4e7" text-anchor="middle">Web · Mobile · WhatsApp</text>
+  <rect x="40" y="352" width="520" height="250" rx="20" fill="#0a2417" stroke="#00FF88"/>
+  <text x="76" y="404" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="34" fill="#00FF88" font-weight="700">API · the gate</text>
+  <text x="76" y="452" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#a8f5cf">✓ who are you?</text>
+  <text x="76" y="492" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#a8f5cf">✓ are you allowed?</text>
+  <text x="76" y="532" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#a8f5cf">✓ not too fast</text>
+  <text x="76" y="572" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#a8f5cf">✓ data looks right</text>
+  <rect x="40" y="642" width="520" height="110" rx="20" fill="#17171b" stroke="#2a2a31"/>
+  <text x="76" y="692" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="34" fill="#f4f4f5" font-weight="700">Logic</text>
+  <text x="76" y="730" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#a1a1aa">rules · webhooks · jobs</text>
+  <rect x="40" y="792" width="250" height="130" rx="20" fill="#17171b" stroke="#2a2a31"/>
+  <text x="64" y="842" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="30" fill="#f4f4f5" font-weight="700">Database</text>
+  <text x="64" y="880" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#a1a1aa">Postgres</text>
+  <text x="64" y="908" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#a1a1aa">Redis</text>
+  <rect x="310" y="792" width="250" height="130" rx="20" fill="#17171b" stroke="#2a2a31"/>
+  <text x="334" y="842" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="30" fill="#f4f4f5" font-weight="700">AI models</text>
+  <text x="334" y="880" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#00FF88">backup if</text>
+  <text x="334" y="908" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#00FF88">one fails</text>
+  <circle r="8" fill="#00FF88"><animateMotion dur="3s" repeatCount="indefinite" path="M300 312 V352 M300 602 V642 M300 752 V792"/></circle>
+  <text x="40" y="982" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#8b8b93">→ users only see their own data</text>
+  <text x="40" y="1022" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" fill="#8b8b93">→ errors become a plan B</text>
+</svg>
