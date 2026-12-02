@@ -1,4 +1,4 @@
-<a href="https://omharregidor.vercel.app"><img src="./assets/header.svg" width="100%" alt="Omhar Regidor. Backend and AI systems engineer. I build the part of the app you never see, then I make sure it looks good too."></a>
+<a href="https://omharregidor.vercel.app"><img src="./assets/header.svg" width="100%" alt="Omhar Regidor. Backend and AI systems engineer. Everything after the click."></a>
 
 <br>
 
