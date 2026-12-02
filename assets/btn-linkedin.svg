@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="88" viewBox="0 0 380 88" fill="none">
-  <rect width="380" height="88" rx="44" fill="#0b0b0d"/><rect x=".5" y=".5" width="379" height="87" rx="43.5" stroke="#ffffff" stroke-opacity=".18"/>
-  <text x="40" y="42" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#f4f4f5">LinkedIn</text>
-  <text x="40" y="66" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#8b8b93">omhar-regidor</text>
-  <text x="336" y="54" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" fill="#f4f4f5">↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="96" viewBox="0 0 380 96" fill="none">
+  <rect width="380" height="96" rx="48" fill="#0b0b0d"/>
+  <rect x=".5" y=".5" width="379" height="95" rx="47.5" stroke="#3a3a42"/>
+  <text x="38" y="46" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#f4f4f5">LinkedIn</text>
+  <text x="38" y="72" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#8b8b93">omhar-regidor</text>
+  <text x="342" y="60" text-anchor="end" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="30" fill="#00FF88">↗</text>
 </svg>

@@ -2,6 +2,10 @@
 
 <br>
 
+<a href="https://wa.me/639506009518?text=Hi%20Omhar%2C%20I%20saw%20your%20GitHub%20and%20want%20to%20talk%20about%20a%20project."><img src="./assets/services.svg" width="100%" alt="What I build for you. WhatsApp and ordering systems, booking and back office systems, AI agents and chatbots, and automations. Start a project."></a>
+
+<br>
+
 <img src="./assets/system.svg" width="100%" alt="How I build. People reach an API gate that checks who they are, what they can do, and how fast they go. Logic runs the business rules, webhooks and scheduled jobs. Data lives in Postgres and Redis, and AI models back each other up.">
 
 <br>
@@ -25,8 +29,12 @@
 
 <br>
 
+<a href="https://wa.me/639506009518?text=Hi%20Omhar%2C%20I%20saw%20your%20GitHub%20and%20want%20to%20talk%20about%20a%20project."><img src="./assets/btn-hire.svg" width="100%" alt="Hire me on WhatsApp. Philippines, UTC+8."></a>
+
+<br>
+
 <p align="center">
-  <a href="https://omharregidor.vercel.app"><img src="./assets/btn-portfolio.svg" width="31%" alt="Portfolio"></a>
+  <a href="https://omharregidor.vercel.app"><img src="./assets/btn-portfolio.svg" width="31%" alt="Portfolio, with a chat that answers questions about my work"></a>
   <a href="https://www.linkedin.com/in/omhar-regidor/"><img src="./assets/btn-linkedin.svg" width="31%" alt="LinkedIn"></a>
-  <a href="https://omharregidor.vercel.app"><img src="./assets/btn-chat.svg" width="31%" alt="Ask my AI"></a>
+  <a href="mailto:omharregidor@gmail.com"><img src="./assets/btn-email.svg" width="31%" alt="Email me"></a>
 </p>

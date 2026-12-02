@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" fill="none">
+  <style>
+    .sans{font-family:Inter,"Segoe UI",Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  </style>
+  <rect width="1200" height="640" rx="24" fill="#0b0b0d"/>
+  <rect x=".5" y=".5" width="1199" height="639" rx="23.5" stroke="#2a2a31"/>
+  <text x="56" y="72" class="mono" font-size="16" letter-spacing="3" fill="#8b8b93">WHAT I BUILD FOR YOU</text>
+  <text x="56" y="122" class="sans" font-size="40" font-weight="700" letter-spacing="-1" fill="#f4f4f5">Systems that run your business<tspan fill="#00FF88">.</tspan></text>
+
+  <g>
+    <rect x="56" y="160" width="532" height="190" rx="18" fill="#17171b" stroke="#2a2a31"/>
+    <text x="88" y="214" class="sans" font-size="30" font-weight="700" fill="#f4f4f5">💬  WhatsApp &amp; ordering</text>
+    <text x="88" y="262" class="sans" font-size="22" fill="#a1a1aa">Customers order in a chat.</text>
+    <text x="88" y="296" class="sans" font-size="22" fill="#a1a1aa">Every order lands in one dashboard.</text>
+
+    <rect x="612" y="160" width="532" height="190" rx="18" fill="#17171b" stroke="#2a2a31"/>
+    <text x="644" y="214" class="sans" font-size="30" font-weight="700" fill="#f4f4f5">📅  Booking &amp; back office</text>
+    <text x="644" y="262" class="sans" font-size="22" fill="#a1a1aa">Bookings, stock, staff and payments,</text>
+    <text x="644" y="296" class="sans" font-size="22" fill="#a1a1aa">all in one database.</text>
+
+    <rect x="56" y="374" width="532" height="190" rx="18" fill="#17171b" stroke="#2a2a31"/>
+    <text x="88" y="428" class="sans" font-size="30" font-weight="700" fill="#f4f4f5">🤖  AI agents &amp; chatbots</text>
+    <text x="88" y="476" class="sans" font-size="22" fill="#a1a1aa">Answer customers day and night,</text>
+    <text x="88" y="510" class="sans" font-size="22" fill="#a1a1aa">with a backup if one AI goes down.</text>
+
+    <rect x="612" y="374" width="532" height="190" rx="18" fill="#17171b" stroke="#2a2a31"/>
+    <text x="644" y="428" class="sans" font-size="30" font-weight="700" fill="#f4f4f5">⚙️  Automations</text>
+    <text x="644" y="476" class="sans" font-size="22" fill="#a1a1aa">Reports, follow-ups and data cleanup</text>
+    <text x="644" y="510" class="sans" font-size="22" fill="#a1a1aa">that run on their own.</text>
+  </g>
+
+  <text x="56" y="606" class="mono" font-size="18" fill="#8b8b93">APIs · databases · integrations · built to keep working</text>
+  <text x="1144" y="606" text-anchor="end" class="mono" font-size="18" fill="#00FF88">Start a project ↗</text>
+</svg>
